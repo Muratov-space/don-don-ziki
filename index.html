@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tosh Qaychi Qog'oz</title>
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<h1>Tosh · Qaychi · Qog'oz</h1>
+<p class="sub">Botga qarshi o'ynang!</p>
+
+<div class="scoreboard">
+  <div class="card w"><div class="card-val" id="sW">0</div><div class="card-lbl">Yutganim</div></div>
+  <div class="card d"><div class="card-val" id="sD">0</div><div class="card-lbl">Tenglik</div></div>
+  <div class="card l"><div class="card-val" id="sL">0</div><div class="card-lbl">Bot yutdi</div></div>
+  <div class="card r" id="rateCard"><div class="card-val" id="sR">0%</div><div class="card-lbl">G'alaba %</div></div>
+</div>
+
+<div class="arena">
+  <div class="fighters">
+    <div class="fighter player">
+      <div class="f-title">Sen</div>
+      <div class="circle" id="pCircle"><span id="pIcon">❓</span></div>
+      <div class="f-name" id="pName"></div>
+    </div>
+    <div class="vs">VS</div>
+    <div class="fighter bot-f">
+      <div class="f-title">Bot</div>
+      <div class="circle" id="bCircle"><span id="bIcon">❓</span></div>
+      <div class="f-name" id="bName"></div>
+    </div>
+  </div>
+  <div class="result" id="result">
+    <div class="result-main" id="rMain"></div>
+    <div class="result-hint" id="rHint"></div>
+  </div>
+</div>
+
+<div class="btns">
+  <button class="btn" id="btn-tosh"   onclick="play('tosh')">  <span class="btn-icon">🪨</span><span class="btn-label">Tosh</span></button>
+  <button class="btn" id="btn-qaychi" onclick="play('qaychi')"><span class="btn-icon">✂️</span><span class="btn-label">Qaychi</span></button>
+  <button class="btn" id="btn-qogoz"  onclick="play('qogoz')"> <span class="btn-icon">📄</span><span class="btn-label">Qog'oz</span></button>
+</div>
+
+<div class="rules">
+  <div class="rules-title">Qoidalar</div>
+  <p>🪨 Tosh ✂️ qaychini sindiradi</p>
+  <p>✂️ Qaychi 📄 qog'ozni kesadi</p>
+  <p>📄 Qog'oz 🪨 toshni o'raydi</p>
+</div>
+
+<button id="resetBtn" onclick="resetAll()">Natijalarni tozalash</button>
+
+<script src="js.js"></script>
+</body>
+</html>
